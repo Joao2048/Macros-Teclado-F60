@@ -47,8 +47,9 @@ lmc_set_handler('MACROS', function(button, direction)
   -- Tecla C (67): Iniciar Transmissão de Tela (Stream)
   elseif (button == 67) then
       lmc_send_keys('^+%{C}') -- Ctrl+Shift+Alt+C
+
   -- Tecla \| (226): Salvar Clipe
-  elseif (button == 226) then\
+  elseif (button == 226) then
       lmc_send_keys('%{C}') -- Alt+C
 
   ---------------------------------------------------------
@@ -57,6 +58,7 @@ lmc_set_handler('MACROS', function(button, direction)
 
   elseif (button == 16) then -- Shift Direito: Executar Código
       lmc_send_keys('^+{1}')
+
   elseif (button == 8) then -- Backpace: Limpar terminal
       lmc_send_keys('^{l}')
 
